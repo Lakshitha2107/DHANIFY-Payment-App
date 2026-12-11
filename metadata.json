@@ -1,0 +1,8 @@
+{
+  "name": "NEXA PAY",
+  "description": "NEXA PAY — Money Moves Smarter. Next-generation digital payment platform with smart splits, expense insights, savings goals, and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
